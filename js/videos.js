@@ -1,0 +1,40 @@
+/*
+  BARBAS CUTS — λίστα βίντεο
+  ---------------------------------------------
+  Για νέο βίντεο, πρόσθεσε μια γραμμή στην κατάλληλη κατηγορία:
+    { id: "WISTIA_ID", title: "Τίτλος", w: 960, h: 540 },
+  - id: το ID του Wistia (π.χ. από https://fast.wistia.net/embed/iframe/ID)
+  - thumb: το ID της εικόνας (προαιρετικό — αν λείπει, παίρνει αυτόματα εικόνα από το Wistia)
+  - w / h: διαστάσεις του βίντεο (για τη σωστή αναλογία)
+  Κατηγορία χωρίς βίντεο δεν εμφανίζεται στο site.
+*/
+window.CATEGORIES = [
+  {
+    slug: "social",
+    title: "Social Media Edits",
+    vertical: true,
+    videos: [
+      { id: "mwklhx9a7g", thumb: "1de0ce55ab1a5558e8d4e053f3132663", title: "Investing Is Simple", w: 720, h: 1280, duration: 24 },
+      { id: "kom720aoa8", thumb: "8260c98ea928a2129cbb7971bdb3f654", title: "Why Most People Stay Broke", w: 720, h: 1280, duration: 27 },
+    ],
+  },
+  {
+    slug: "film",
+    title: "Film Editing Projects",
+    videos: [
+      { id: "5ky4iq81db", thumb: "bda2d9e5bc98937d3aa62ae59e509e15", title: "Annabelle: Creation — Horror Trailer", w: 960, h: 400, duration: 62 },
+      { id: "htupyr541g", thumb: "0b2c866fab3e7d4887e48399d0f88c93d738a4ac", title: "Determined — Action Teaser", w: 960, h: 540, duration: 32 },
+      { id: "vwksmtbxpo", thumb: "910f25b520e740bef4bdb131b1ab3466636db75c", title: "Eye for an Eye — Action Teaser", w: 960, h: 540, duration: 29 },
+    ],
+  },
+  {
+    slug: "sound",
+    title: "Sound Design & Film Scoring",
+    videos: [],
+  },
+  {
+    slug: "scoring",
+    title: "Film Scoring Projects",
+    videos: [],
+  },
+];

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barbas Cuts — Video Editor</title>
+  <meta name="description" content="Barbas Cuts — video editing portfolio: social media edits, film editing, sound design and film scoring.">
+  <meta property="og:title" content="Barbas Cuts — Video Editor">
+  <meta property="og:description" content="Social media edits, film editing, sound design and film scoring.">
+  <meta property="og:image" content="https://barbascuts.github.io/assets/images/logo.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="assets/images/favicon.png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <a class="nav__brand" href="#top" aria-label="Barbas Cuts — home">
+      <img src="assets/images/logo.png" alt="Barbas Cuts" width="1074" height="737">
+    </a>
+    <nav class="nav__links" id="nav-links" aria-label="Sections"></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero__logo" src="assets/images/logo.png" alt="Barbas Cuts" width="1074" height="737">
+      <p class="hero__role">Video Editor</p>
+      <p class="hero__tags" id="hero-tags"></p>
+      <a class="hero__cta" href="#work">See the work</a>
+    </section>
+
+    <div id="work"></div>
+
+    <section class="contact" id="contact">
+      <h2 class="section__title"><span class="slash" aria-hidden="true"></span>Let's work together</h2>
+      <p class="contact__lead">Have a project in mind? Get in touch.</p>
+      <div class="contact__links">
+        <a class="btn" href="https://www.instagram.com/barbascuts/" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://www.tiktok.com/@barbascuts" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> BARBAS CUTS</footer>
+
+  <div class="player" id="player" hidden role="dialog" aria-modal="true" aria-label="Video player">
+    <button class="player__close" id="player-close" aria-label="Close">×</button>
+    <div class="player__frame" id="player-frame"></div>
+    <p class="player__title" id="player-title"></p>
+  </div>
+
+  <script src="js/videos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
