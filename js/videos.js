@@ -14,6 +14,7 @@
 window.CATEGORIES = [
   {
     slug: "social",
+    short: "Social",
     title: "Social Media Edits",
     vertical: true,
     videos: [
@@ -24,6 +25,7 @@ window.CATEGORIES = [
   },
   {
     slug: "youtube",
+    short: "YouTube",
     title: "YouTube Edits",
     videos: [
       { id: "l5psxqumg9", thumb: "4017d295dc9dc1fcd2365cc2e8462ae5493f07b4", title: "The Example That Will Expose the True Value of Money", w: 960, h: 540, duration: 55 },
@@ -31,6 +33,7 @@ window.CATEGORIES = [
   },
   {
     slug: "film",
+    short: "Film",
     title: "Film Editing Projects",
     videos: [
       { id: "5ky4iq81db", thumb: "bda2d9e5bc98937d3aa62ae59e509e15", title: "Annabelle: Creation — Horror Trailer", w: 960, h: 400, duration: 62 },
@@ -40,6 +43,7 @@ window.CATEGORIES = [
   },
   {
     slug: "sound",
+    short: "Sound",
     title: "Sound Design & Film Scoring Projects",
     videos: [
       { youtube: "JlLdsY_rcEk", title: "MasqeD", w: 16, h: 9, duration: 331 },
@@ -47,6 +51,7 @@ window.CATEGORIES = [
   },
   {
     slug: "scoring",
+    short: "Scoring",
     title: "Film Scoring Projects",
     videos: [],
   },

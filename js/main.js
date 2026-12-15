@@ -23,7 +23,9 @@
   cats.forEach(function (cat) {
     var a = document.createElement("a");
     a.href = "#" + cat.slug;
-    a.textContent = cat.title.replace(" Projects", "");
+    a.innerHTML = '<span class="l-full"></span><span class="l-short"></span>';
+    a.querySelector(".l-full").textContent = cat.title.replace(" Projects", "");
+    a.querySelector(".l-short").textContent = cat.short || cat.title;
     nav.appendChild(a);
 
     var sec = document.createElement("section");
