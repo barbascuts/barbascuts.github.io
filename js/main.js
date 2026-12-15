@@ -5,6 +5,7 @@
   var tags = document.getElementById("hero-tags");
 
   function thumb(v) {
+    if (v.youtube) return "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg";
     if (v.thumb) {
       var size = v.h > v.w ? "720x1280" : "1280x" + Math.round(1280 * v.h / v.w);
       return "https://embed-ssl.wistia.com/deliveries/" + v.thumb + ".jpg?image_crop_resized=" + size;
@@ -81,9 +82,11 @@
     lastFocus = document.activeElement;
     frame.style.setProperty("--ar", v.w + " / " + v.h);
     frame.classList.toggle("is-vertical", v.h > v.w);
-    frame.innerHTML =
-      '<iframe src="https://fast.wistia.net/embed/iframe/' + encodeURIComponent(v.id) +
-      '?autoPlay=true" allow="autoplay; fullscreen" allowfullscreen title=""></iframe>';
+    var src = v.youtube
+      ? "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(v.youtube) + "?autoplay=1&rel=0"
+      : "https://fast.wistia.net/embed/iframe/" + encodeURIComponent(v.id) + "?autoPlay=true";
+    frame.innerHTML = '<iframe allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title=""></iframe>';
+    frame.querySelector("iframe").src = src;
     frame.querySelector("iframe").title = v.title;
     title.textContent = v.title;
     player.hidden = false;
