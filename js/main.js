@@ -83,7 +83,7 @@
     frame.classList.toggle("is-vertical", v.h > v.w);
     frame.innerHTML =
       '<iframe src="https://fast.wistia.net/embed/iframe/' + encodeURIComponent(v.id) +
-      '?autoPlay=true&playerColor=e01e1e" allow="autoplay; fullscreen" allowfullscreen title=""></iframe>';
+      '?autoPlay=true" allow="autoplay; fullscreen" allowfullscreen title=""></iframe>';
     frame.querySelector("iframe").title = v.title;
     title.textContent = v.title;
     player.hidden = false;
