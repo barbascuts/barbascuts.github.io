@@ -103,7 +103,11 @@ a { color: inherit; }
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   align-items: start;
 }
-.grid--vertical { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 260px)); }
+.grid--vertical {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 300px));
+  justify-content: space-evenly;
+  row-gap: 40px;
+}
 
 .card {
   all: unset; cursor: pointer; display: block;
