@@ -17,7 +17,7 @@ window.CATEGORIES = [
     vertical: true,
     videos: [
       { id: "mwklhx9a7g", thumb: "1de0ce55ab1a5558e8d4e053f3132663", title: "Investing Is Simple", w: 720, h: 1280, duration: 24 },
-      { id: "vjqwrp7sds", thumb: "e436f6178c07dc7e00e04edca91de953fdc39233", title: "ΟΙ ΚΟΥΛΕΣ ΠΡΟΕΙΔΟΠΟΙΗΣΕΙΣ ΤΟΥ ΜΗΤΣΟΤΑΚΗ", w: 720, h: 1280, duration: 40 },
+      { id: "vjqwrp7sds", thumb: "e436f6178c07dc7e00e04edca91de953fdc39233", title: "ΟΙ ΚΟΥΛΕΣ ΠΡΟΕΙΔΟΠΟΙΗΣΕΙΣ ΤΟΥ ΜΗΤΣΟΤΑΚΗ", link: "https://www.tiktok.com/@giannistsitouris/video/7718796121614634262", w: 720, h: 1280, duration: 40 },
       { id: "kom720aoa8", thumb: "8260c98ea928a2129cbb7971bdb3f654", title: "Why Most People Stay Broke", w: 720, h: 1280, duration: 27 },
     ],
   },
