@@ -46,7 +46,20 @@
       card.querySelector("img").src = thumb(v);
       card.querySelector(".card__title").textContent = v.title;
       card.addEventListener("click", function () { open(v); });
-      grid.appendChild(card);
+
+      var item = document.createElement("div");
+      item.className = "item";
+      item.appendChild(card);
+      if (v.link && /^https:\/\//.test(v.link)) {
+        var link = document.createElement("a");
+        link.className = "card__link";
+        link.href = v.link;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = v.linkText || "TikTok link";
+        item.appendChild(link);
+      }
+      grid.appendChild(item);
     });
 
     sec.appendChild(grid);
